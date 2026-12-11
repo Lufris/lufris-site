@@ -1,0 +1,222 @@
+{
+  "application": "Lufris",
+  "release": "0.13",
+  "profiles": [
+    {
+      "profile": "Arche",
+      "weights": "Qwen2.5 Coder 7B",
+      "runtime": "llama.cpp в программе, Ollama по выбору",
+      "future": "Arche 1.0 в разработке",
+      "purpose": "Сайты, задачи по коду и проверка правок.",
+      "verified": "Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках."
+    },
+    {
+      "profile": "Amica",
+      "weights": "Qwen3 4B Instruct",
+      "runtime": "Ollama на компьютере",
+      "future": "Amica 1.0 запланирована",
+      "purpose": "Повседневные вопросы, планы, выбор и разговоры.",
+      "verified": "Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы."
+    }
+  ],
+  "progress": [
+    {
+      "name": "Lufris · приложение",
+      "complete": 65,
+      "remaining": "Подключение плагинов, установщик и проверка на разных ПК."
+    },
+    {
+      "name": "Arche 1.0",
+      "complete": 25,
+      "remaining": "Проверка датасета, дообучение весов и оценка на новых задачах."
+    },
+    {
+      "name": "Amica 1.0",
+      "complete": 15,
+      "remaining": "Примеры диалогов, дообучение и самостоятельный запуск модели."
+    }
+  ],
+  "sources": [
+    {
+      "id": "grid",
+      "title": "MDN · CSS Grid",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Колонки, строки и сетка карточек.",
+      "terms": [
+        "css grid",
+        "grid",
+        "css-сетк"
+      ]
+    },
+    {
+      "id": "flexbox",
+      "title": "MDN · Flexbox",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Выравнивание элементов и перенос строк.",
+      "terms": [
+        "flexbox",
+        "flex"
+      ]
+    },
+    {
+      "id": "fetch",
+      "title": "MDN · Fetch API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Запросы из JavaScript и обработка ответа.",
+      "terms": [
+        "fetch"
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "MDN · Веб-формы",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Поля, подписи и отправка формы.",
+      "terms": [
+        "html-форм",
+        "форма на сайте",
+        "форму на сайте",
+        "html form",
+        "форма обратной связи",
+        "<form"
+      ]
+    },
+    {
+      "id": "map",
+      "title": "MDN · Array.map",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Преобразование элементов массива.",
+      "terms": [
+        "array.map",
+        "array.prototype.map",
+        ".map("
+      ]
+    },
+    {
+      "id": "events",
+      "title": "MDN · События JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Клики, обработчики и события в браузере.",
+      "terms": [
+        "addeventlistener",
+        "обработчик",
+        "по клику",
+        "нажимались"
+      ]
+    },
+    {
+      "id": "html",
+      "title": "MDN · Основы HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Структура страницы, ссылки, заголовки и блоки.",
+      "terms": [
+        "основы html",
+        "семантическ",
+        "html-блок"
+      ]
+    },
+    {
+      "id": "css",
+      "title": "MDN · Основы CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+      "category": "Сайты",
+      "profiles": "Arche",
+      "description": "Базовые стили, шрифты и селекторы.",
+      "terms": [
+        "основы css",
+        "селектор",
+        "шрифт сайта"
+      ]
+    },
+    {
+      "id": "pathlib",
+      "title": "Python · pathlib",
+      "url": "https://docs.python.org/3.14/library/pathlib.html",
+      "category": "Python",
+      "profiles": "Arche",
+      "description": "Работа с файловыми путями.",
+      "terms": [
+        "pathlib"
+      ]
+    },
+    {
+      "id": "python",
+      "title": "Python · Учебник",
+      "url": "https://docs.python.org/3.14/tutorial/",
+      "category": "Python",
+      "profiles": "Arche",
+      "description": "Справочник по синтаксису и стандартным типам.",
+      "terms": [
+        "основы python",
+        "учебник python",
+        "синтаксис python"
+      ]
+    },
+    {
+      "id": "tkinter",
+      "title": "Python · Tkinter",
+      "url": "https://docs.python.org/3.14/library/tkinter.html",
+      "category": "Python",
+      "profiles": "Arche",
+      "description": "Интерфейс окон и виджетов настольных приложений.",
+      "terms": [
+        "tkinter"
+      ]
+    },
+    {
+      "id": "wiki",
+      "title": "Википедия · Поиск статей",
+      "url": "https://ru.wikipedia.org/wiki/Заглавная_страница",
+      "category": "Справка",
+      "profiles": "Arche, Amica",
+      "description": "Энциклопедические запросы и ссылки на статьи.",
+      "terms": []
+    },
+    {
+      "id": "commons",
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "category": "Изображения",
+      "profiles": "Arche, Amica",
+      "description": "Открытые изображения с указанием автора и лицензии.",
+      "terms": []
+    },
+    {
+      "id": "celeste",
+      "title": "Valve · Селеста в Deadlock",
+      "url": "https://store.steampowered.com/news/app/1422450/view/530996781696156969",
+      "category": "Справка",
+      "profiles": "Arche, Amica",
+      "description": "Локальная заметка о героине по официальному анонсу.",
+      "terms": []
+    },
+    {
+      "id": "unicode",
+      "title": "Unicode · Список эмодзи",
+      "url": "https://unicode.org/emoji/charts/full-emoji-list.html",
+      "category": "Общение",
+      "profiles": "Amica",
+      "description": "Справочник символов для оформления сообщений.",
+      "terms": []
+    }
+  ],
+  "learning": {
+    "arche_examples": 51,
+    "arche_control_tasks": 12,
+    "weights_updated": false
+  }
+}

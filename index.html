@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог профилей Arche и Amica, проверенных источников и учебных материалов Lufris.">
+  <title>Каталог знаний · Lufris</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#main">Lufris</a>
+      <nav aria-label="Разделы каталога">
+        <a href="#models">Модели</a>
+        <a href="#progress">Готовность</a>
+        <a href="#sources">Источники</a>
+        <a href="#learning">Обучение</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro wrap" aria-labelledby="heading">
+      <div>
+        <p class="label">Документация Lufris 0.13</p>
+        <h1 id="heading">Каталог<br>знаний</h1>
+      </div>
+      <div class="intro-description">
+        <p>Профили Arche и Amica, источники для поиска и примеры, на которых проект проверяет качество ответов.</p>
+        <a class="primary" href="#sources">Найти источник</a>
+      </div>
+    </section>
+    <section id="models" class="wrap section" aria-labelledby="models-heading">
+      <h2 id="models-heading">Модели</h2>
+      <p class="section-note">Назначение профилей и подтверждённые возможности Lufris. Знания базовых моделей распределены в их весах.</p>
+      <div class="models">
+        <article class="model"><p class="label">Arche 1.0 в разработке</p><h3>Arche</h3><p>Сайты, задачи по коду и проверка правок.</p><dl><dt>Текущие веса</dt><dd>Qwen2.5 Coder 7B</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору</dd><dt>Что проверяли</dt><dd>Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках.</dd></dl></article>
+<article class="model"><p class="label">Amica 1.0 запланирована</p><h3>Amica</h3><p>Повседневные вопросы, планы, выбор и разговоры.</p><dl><dt>Текущие веса</dt><dd>Qwen3 4B Instruct</dd><dt>Запуск</dt><dd>Ollama на компьютере</dd><dt>Что проверяли</dt><dd>Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы.</dd></dl></article>
+      </div>
+    </section>
+    <section id="progress" class="wrap section" aria-labelledby="progress-heading">
+      <h2 id="progress-heading">Готовность к релизу</h2>
+      <p class="section-note">Рабочая оценка по этапам разработки. Проценты отражают объём уже выполненной работы.</p>
+      <div class="progress-grid">
+        <article class="progress-card"><h3>Lufris · приложение</h3><p class="percentage"><strong>65%</strong> готово<span>Осталось 35%</span></p><progress value="65" max="100" aria-label="Lufris · приложение"></progress><p>Подключение плагинов, установщик и проверка на разных ПК.</p></article>
+<article class="progress-card"><h3>Arche 1.0</h3><p class="percentage"><strong>25%</strong> готово<span>Осталось 75%</span></p><progress value="25" max="100" aria-label="Arche 1.0"></progress><p>Проверка датасета, дообучение весов и оценка на новых задачах.</p></article>
+<article class="progress-card"><h3>Amica 1.0</h3><p class="percentage"><strong>15%</strong> готово<span>Осталось 85%</span></p><progress value="15" max="100" aria-label="Amica 1.0"></progress><p>Примеры диалогов, дообучение и самостоятельный запуск модели.</p></article>
+      </div>
+    </section>
+    <section id="sources" class="wrap section" aria-labelledby="sources-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="sources-heading">Проверенные источники</h2>
+          <p class="section-note">Документация читается по выбранным адресам. Справочный поиск использует Википедию, фотографии — Wikimedia Commons.</p>
+        </div>
+        <a class="download" href="catalog.json" download>Скачать каталог JSON</a>
+      </div>
+      <div id="filters" class="filters" hidden>
+        <label for="query">Поиск по названию или теме
+          <input id="query" type="search" placeholder="Например, клики или Python" autocomplete="off">
+        </label>
+        <label for="profile">Профиль
+          <select id="profile">
+            <option value="">Все профили</option>
+            <option value="Arche">Arche</option>
+            <option value="Amica">Amica</option>
+          </select>
+        </label>
+      </div>
+      <p id="count" class="count" role="status" aria-live="polite"></p>
+      <ul id="source-list" class="source-grid">
+        <li data-profiles="Arche" data-terms="css grid grid css-сетк"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts">MDN · CSS Grid</a></h3><p>Колонки, строки и сетка карточек.</p></li>
+<li data-profiles="Arche" data-terms="flexbox flex"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts">MDN · Flexbox</a></h3><p>Выравнивание элементов и перенос строк.</p></li>
+<li data-profiles="Arche" data-terms="fetch"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch">MDN · Fetch API</a></h3><p>Запросы из JavaScript и обработка ответа.</p></li>
+<li data-profiles="Arche" data-terms="html-форм форма на сайте форму на сайте html form форма обратной связи &lt;form"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form">MDN · Веб-формы</a></h3><p>Поля, подписи и отправка формы.</p></li>
+<li data-profiles="Arche" data-terms="array.map array.prototype.map .map("><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map">MDN · Array.map</a></h3><p>Преобразование элементов массива.</p></li>
+<li data-profiles="Arche" data-terms="addeventlistener обработчик по клику нажимались"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events">MDN · События JavaScript</a></h3><p>Клики, обработчики и события в браузере.</p></li>
+<li data-profiles="Arche" data-terms="основы html семантическ html-блок"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content">MDN · Основы HTML</a></h3><p>Структура страницы, ссылки, заголовки и блоки.</p></li>
+<li data-profiles="Arche" data-terms="основы css селектор шрифт сайта"><p class="source-label">Сайты · Arche</p><h3><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics">MDN · Основы CSS</a></h3><p>Базовые стили, шрифты и селекторы.</p></li>
+<li data-profiles="Arche" data-terms="pathlib"><p class="source-label">Python · Arche</p><h3><a href="https://docs.python.org/3.14/library/pathlib.html">Python · pathlib</a></h3><p>Работа с файловыми путями.</p></li>
+<li data-profiles="Arche" data-terms="основы python учебник python синтаксис python"><p class="source-label">Python · Arche</p><h3><a href="https://docs.python.org/3.14/tutorial/">Python · Учебник</a></h3><p>Справочник по синтаксису и стандартным типам.</p></li>
+<li data-profiles="Arche" data-terms="tkinter"><p class="source-label">Python · Arche</p><h3><a href="https://docs.python.org/3.14/library/tkinter.html">Python · Tkinter</a></h3><p>Интерфейс окон и виджетов настольных приложений.</p></li>
+<li data-profiles="Arche, Amica" data-terms=""><p class="source-label">Справка · Arche, Amica</p><h3><a href="https://ru.wikipedia.org/wiki/Заглавная_страница">Википедия · Поиск статей</a></h3><p>Энциклопедические запросы и ссылки на статьи.</p></li>
+<li data-profiles="Arche, Amica" data-terms=""><p class="source-label">Изображения · Arche, Amica</p><h3><a href="https://commons.wikimedia.org/wiki/Main_Page">Wikimedia Commons</a></h3><p>Открытые изображения с указанием автора и лицензии.</p></li>
+<li data-profiles="Arche, Amica" data-terms=""><p class="source-label">Справка · Arche, Amica</p><h3><a href="https://store.steampowered.com/news/app/1422450/view/530996781696156969">Valve · Селеста в Deadlock</a></h3><p>Локальная заметка о героине по официальному анонсу.</p></li>
+<li data-profiles="Amica" data-terms=""><p class="source-label">Общение · Amica</p><h3><a href="https://unicode.org/emoji/charts/full-emoji-list.html">Unicode · Список эмодзи</a></h3><p>Справочник символов для оформления сообщений.</p></li>
+      </ul>
+    </section>
+    <section id="learning" class="learning" aria-labelledby="learning-heading">
+      <div class="wrap section">
+        <h2 id="learning-heading">Как происходит обучение</h2>
+        <div class="steps">
+          <article><h3>Примеры</h3><p>Для HTML, Python, общения и других задач составляют пары из запроса и проверенного ответа. Исправленные ответы добавляют в набор после проверки.</p></article>
+          <article><h3>Отдельные проверки</h3><p>Контрольные задачи держат отдельно от учебных. На них проверяют код, работу кнопок, точность источников и соблюдение формата.</p></article>
+          <article><h3>Дообучение весов</h3><p>Обучающий запуск меняет веса на подготовленных примерах. Затем новую сборку прогоняют на тех же контрольных задачах и на свежих запросах.</p></article>
+        </div>
+        <p class="run-note"><strong>Сейчас.</strong> Для Arche подготовлены учебные примеры (51) и контрольные задания (12). В сборке 0.13 для ответов используются исходные веса Qwen. Чтение документации даёт модели материалы для текущего ответа. Оценки и правки помогают подготовить данные к следующему обучению.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <strong>Lufris</strong>
+    <span>Публичная документация проекта</span>
+  </footer>
+</body>
+</html>
