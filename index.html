@@ -24,7 +24,7 @@
   <main id="main">
     <section class="intro wrap" aria-labelledby="heading">
       <div>
-        <p class="label">Документация Lufris 0.13</p>
+        <p class="label">Документация Lufris 0.15</p>
         <h1 id="heading">Каталог<br>знаний</h1>
       </div>
       <div class="intro-description">
@@ -36,17 +36,17 @@
       <h2 id="models-heading">Модели</h2>
       <p class="section-note">Назначение профилей и подтверждённые возможности Lufris. Знания базовых моделей распределены в их весах.</p>
       <div class="models">
-        <article class="model"><p class="label">Arche 1.0 в разработке</p><h3>Arche</h3><p>Сайты, задачи по коду и проверка правок.</p><dl><dt>Текущие веса</dt><dd>Qwen2.5 Coder 7B</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору</dd><dt>Что проверяли</dt><dd>Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках.</dd></dl></article>
-<article class="model"><p class="label">Amica 1.0 запланирована</p><h3>Amica</h3><p>Повседневные вопросы, планы, выбор и разговоры.</p><dl><dt>Текущие веса</dt><dd>Qwen3 4B Instruct</dd><dt>Запуск</dt><dd>Ollama на компьютере</dd><dt>Что проверяли</dt><dd>Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы.</dd></dl></article>
+        <article class="model"><p class="label">Arche 1.0 в разработке</p><h3>Arche</h3><p>Технические задачи, сайты, правки файлов и проверка результата.</p><dl><dt>Текущие веса</dt><dd>Qwen2.5 Coder 7B</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору</dd><dt>Что проверяли</dt><dd>Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках.</dd><dt>Направление</dt><dd>Ориентир — Claude Fable 5.2: выполнить задачу целиком, учесть ограничения и явно описать проверку. Уровень качества Arche измеряется собственными контрольными заданиями.</dd></dl></article>
+<article class="model"><p class="label">Amica 1.0 запланирована</p><h3>Amica</h3><p>Общение, творческие идеи, повседневные вопросы и изображения через локальный ComfyUI.</p><dl><dt>Текущие веса</dt><dd>Qwen3 4B Instruct</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору. Для изображений — локальный ComfyUI.</dd><dt>Что проверяли</dt><dd>Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы.</dd><dt>Направление</dt><dd>Amica направляет творческие запросы на изображения в ComfyUI. Для этой функции нужны запущенный ComfyUI и локальные веса Stable Diffusion 1.5.</dd></dl></article>
       </div>
     </section>
     <section id="progress" class="wrap section" aria-labelledby="progress-heading">
       <h2 id="progress-heading">Готовность к релизу</h2>
       <p class="section-note">Рабочая оценка по этапам разработки. Проценты отражают объём уже выполненной работы.</p>
       <div class="progress-grid">
-        <article class="progress-card"><h3>Lufris · приложение</h3><p class="percentage"><strong>65%</strong> готово<span>Осталось 35%</span></p><progress value="65" max="100" aria-label="Lufris · приложение"></progress><p>Подключение плагинов, установщик и проверка на разных ПК.</p></article>
+        <article class="progress-card"><h3>Lufris · приложение</h3><p class="percentage"><strong>70%</strong> готово<span>Осталось 30%</span></p><progress value="70" max="100" aria-label="Lufris · приложение"></progress><p>Установщик, проверка плагина с видеокартами на разных ПК и расширение каталога плагинов.</p></article>
 <article class="progress-card"><h3>Arche 1.0</h3><p class="percentage"><strong>25%</strong> готово<span>Осталось 75%</span></p><progress value="25" max="100" aria-label="Arche 1.0"></progress><p>Проверка датасета, дообучение весов и оценка на новых задачах.</p></article>
-<article class="progress-card"><h3>Amica 1.0</h3><p class="percentage"><strong>15%</strong> готово<span>Осталось 85%</span></p><progress value="15" max="100" aria-label="Amica 1.0"></progress><p>Примеры диалогов, дообучение и самостоятельный запуск модели.</p></article>
+<article class="progress-card"><h3>Amica 1.0</h3><p class="percentage"><strong>15%</strong> готово<span>Осталось 85%</span></p><progress value="15" max="100" aria-label="Amica 1.0"></progress><p>Примеры диалогов, дообучение и контроль качества собственных весов.</p></article>
       </div>
     </section>
     <section id="sources" class="wrap section" aria-labelledby="sources-heading">
@@ -96,7 +96,7 @@
           <article><h3>Отдельные проверки</h3><p>Контрольные задачи держат отдельно от учебных. На них проверяют код, работу кнопок, точность источников и соблюдение формата.</p></article>
           <article><h3>Дообучение весов</h3><p>Обучающий запуск меняет веса на подготовленных примерах. Затем новую сборку прогоняют на тех же контрольных задачах и на свежих запросах.</p></article>
         </div>
-        <p class="run-note"><strong>Сейчас.</strong> Для Arche подготовлены учебные примеры (51) и контрольные задания (12). В сборке 0.13 для ответов используются исходные веса Qwen. Чтение документации даёт модели материалы для текущего ответа. Оценки и правки помогают подготовить данные к следующему обучению.</p>
+        <p class="run-note"><strong>Сейчас.</strong> Для Arche подготовлены учебные примеры (51) и контрольные задания (12). В сборке 0.15 оба профиля отвечают офлайн через встроенный движок и исходные веса Qwen. Отзывы и исправления помогают отбирать примеры для будущего дообучения. Чтение документации даёт модели материалы для текущего ответа. Оценки и правки помогают подготовить данные к следующему обучению.</p>
       </div>
     </section>
   </main>
