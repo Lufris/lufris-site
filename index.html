@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Каталог профилей Arche и Amica, проверенных источников и учебных материалов Lufris.">
-  <title>Каталог знаний · Lufris</title>
+  <meta name="theme-color" content="#151225">
+  <meta name="description" content="Lufris — локальный помощник для Windows. Arche работает с кодом, Amica помогает с творческими задачами.">
+  <title>Lufris · Локальный помощник для Windows</title>
   <link rel="stylesheet" href="styles.css">
   <script src="catalog.js" defer></script>
 </head>
@@ -13,38 +14,60 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#main">Lufris</a>
-      <nav aria-label="Разделы каталога">
+      <nav aria-label="Разделы сайта">
         <a href="#models">Модели</a>
-        <a href="#progress">Готовность</a>
-        <a href="#sources">Источники</a>
+        <a href="#knowledge">База Arche</a>
         <a href="#learning">Обучение</a>
       </nav>
+      <a class="header-link" href="#progress">Готовность</a>
     </div>
   </header>
   <main id="main">
     <section class="intro wrap" aria-labelledby="heading">
       <div>
-        <p class="label">Документация Lufris 0.15</p>
-        <h1 id="heading">Каталог<br>знаний</h1>
+        <p class="label">Windows · Версия 0.16</p>
+        <h1 id="heading">Помощник <br>на твоём ПК</h1>
+        <p class="hero-copy">Arche помогает с кодом и сайтами. Amica — с идеями и изображениями. Оба профиля работают офлайн.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#models">Выбрать профиль</a>
+          <a class="secondary" href="#sources">Найти источник</a>
+        </div>
       </div>
-      <div class="intro-description">
-        <p>Профили Arche и Amica, источники для поиска и примеры, на которых проект проверяет качество ответов.</p>
-        <a class="primary" href="#sources">Найти источник</a>
+      <div class="chat-preview" aria-label="Пример диалога с Arche">
+        <div class="chat-heading"><strong>Lufris</strong><span>Автономный режим</span></div>
+        <div class="chat-body">
+          <span class="chat-speaker">Вы</span>
+          <p class="chat-question">Почему карточки выходят за экран на телефоне?</p>
+          <span class="chat-speaker">Arche</span>
+          <p>Проверь минимальную ширину колонок. Для карточек задай размер, который сжимается до ширины контейнера.</p>
+          <div class="chat-snippet"><code>minmax(min(100%, 16rem), 1fr)</code></div>
+        </div>
+        <a class="chat-guide" href="#knowledge">Открыть справку по CSS Grid <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section id="models" class="wrap section" aria-labelledby="models-heading">
-      <h2 id="models-heading">Модели</h2>
-      <p class="section-note">Назначение профилей и подтверждённые возможности Lufris. Знания базовых моделей распределены в их весах.</p>
+      <h2 id="models-heading">Два профиля</h2>
       <div class="models">
-        <article class="model"><p class="label">Arche 1.0 в разработке</p><h3>Arche</h3><p>Технические задачи, сайты, правки файлов и проверка результата.</p><dl><dt>Текущие веса</dt><dd>Qwen2.5 Coder 7B</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору</dd><dt>Что проверяли</dt><dd>Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках.</dd><dt>Направление</dt><dd>Ориентир — Claude Fable 5.2: выполнить задачу целиком, учесть ограничения и явно описать проверку. Уровень качества Arche измеряется собственными контрольными заданиями.</dd></dl></article>
-<article class="model"><p class="label">Amica 1.0 запланирована</p><h3>Amica</h3><p>Общение, творческие идеи, повседневные вопросы и изображения через локальный ComfyUI.</p><dl><dt>Текущие веса</dt><dd>Qwen3 4B Instruct</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору. Для изображений — локальный ComfyUI.</dd><dt>Что проверяли</dt><dd>Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы.</dd><dt>Направление</dt><dd>Amica направляет творческие запросы на изображения в ComfyUI. Для этой функции нужны запущенный ComfyUI и локальные веса Stable Diffusion 1.5.</dd></dl></article>
+        <article class="model"><p class="label">Arche 1.0 в разработке</p><h3>Arche</h3><p>Технические задачи, сайты, правки файлов и проверка результата.</p><dl><dt>Текущие веса</dt><dd>Qwen2.5 Coder 7B</dd><dt>Запуск</dt><dd>llama.cpp в программе, Ollama по выбору</dd><dt>Что проверяли</dt><dd>Генерация HTML, скачивание, правки файлов, раскрытие описаний в карточках и локальные справки.</dd><dt>Направление</dt><dd>Ориентир — Claude Fable 5.2: выполнить задачу целиком, учесть ограничения и явно описать проверку. Уровень качества Arche измеряется собственными контрольными заданиями.</dd></dl></article>
+<article class="model"><p class="label">Amica 1.0 запланирована</p><h3>Amica</h3><p>Общение, творческие идеи, повседневные вопросы и изображения через локальный ComfyUI.</p><dl><dt>Текущие веса</dt><dd>Qwen3 4B Instruct</dd><dt>Запуск</dt><dd>llama.cpp для общения и stable-diffusion.cpp для изображений. ComfyUI доступен как запасной вариант.</dd><dt>Что проверяли</dt><dd>Разговор о повседневных ситуациях, помощь с планом и поддерживающие ответы.</dd><dt>Направление</dt><dd>Amica запускает локальный движок изображений прямо из Lufris. Для первой версии используются веса Stable Diffusion 1.5.</dd></dl></article>
       </div>
+    </section>
+    <section id="knowledge" class="wrap section" aria-labelledby="knowledge-heading">
+      <h2 id="knowledge-heading">База Arche</h2>
+      <p class="section-note">Короткие справки по типовым задачам из локальной базы приложения.</p>
+      <ul class="guide-list">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/minmax">Адаптивная сетка без горизонтальной прокрутки<span aria-hidden="true">↗</span></a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded">Раскрытие содержимого и состояние кнопки<span aria-hidden="true">↗</span></a></li>
+<li><a href="https://docs.python.org/3/library/csv.html">Чтение UTF-8 и CSV в Python<span aria-hidden="true">↗</span></a></li>
+<li><a href="https://docs.python.org/3/library/pathlib.html#pathlib.Path.replace">Запись обновлённого файла<span aria-hidden="true">↗</span></a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label">Подписи и ошибки в веб-формах<span aria-hidden="true">↗</span></a></li>
+      </ul>
     </section>
     <section id="progress" class="wrap section" aria-labelledby="progress-heading">
       <h2 id="progress-heading">Готовность к релизу</h2>
-      <p class="section-note">Рабочая оценка по этапам разработки. Проценты отражают объём уже выполненной работы.</p>
+      <p class="section-note">Рабочая оценка по этапам разработки.</p>
       <div class="progress-grid">
-        <article class="progress-card"><h3>Lufris · приложение</h3><p class="percentage"><strong>70%</strong> готово<span>Осталось 30%</span></p><progress value="70" max="100" aria-label="Lufris · приложение"></progress><p>Установщик, проверка плагина с видеокартами на разных ПК и расширение каталога плагинов.</p></article>
+        <article class="progress-card"><h3>Lufris · приложение</h3><p class="percentage"><strong>75%</strong> готово<span>Осталось 25%</span></p><progress value="75" max="100" aria-label="Lufris · приложение"></progress><p>Установщик, проверки на разных ПК и более удобное управление локальными моделями.</p></article>
 <article class="progress-card"><h3>Arche 1.0</h3><p class="percentage"><strong>25%</strong> готово<span>Осталось 75%</span></p><progress value="25" max="100" aria-label="Arche 1.0"></progress><p>Проверка датасета, дообучение весов и оценка на новых задачах.</p></article>
 <article class="progress-card"><h3>Amica 1.0</h3><p class="percentage"><strong>15%</strong> готово<span>Осталось 85%</span></p><progress value="15" max="100" aria-label="Amica 1.0"></progress><p>Примеры диалогов, дообучение и контроль качества собственных весов.</p></article>
       </div>
@@ -96,13 +119,14 @@
           <article><h3>Отдельные проверки</h3><p>Контрольные задачи держат отдельно от учебных. На них проверяют код, работу кнопок, точность источников и соблюдение формата.</p></article>
           <article><h3>Дообучение весов</h3><p>Обучающий запуск меняет веса на подготовленных примерах. Затем новую сборку прогоняют на тех же контрольных задачах и на свежих запросах.</p></article>
         </div>
-        <p class="run-note"><strong>Сейчас.</strong> Для Arche подготовлены учебные примеры (51) и контрольные задания (12). В сборке 0.15 оба профиля отвечают офлайн через встроенный движок и исходные веса Qwen. Отзывы и исправления помогают отбирать примеры для будущего дообучения. Чтение документации даёт модели материалы для текущего ответа. Оценки и правки помогают подготовить данные к следующему обучению.</p>
+        <p class="run-note">Для Arche подготовлены учебные примеры (55) и контрольные задания (12). В сборке 0.16 оба профиля отвечают офлайн через встроенный движок и исходные веса Qwen. В базе Arche доступны 5 справок по коду. Оценки и правки помогают подготовить данные для дообучения.</p>
       </div>
     </section>
   </main>
   <footer class="wrap footer">
     <strong>Lufris</strong>
     <span>Публичная документация проекта</span>
+    <a href="https://github.com/Lufris/lufris-site">GitHub</a>
   </footer>
 </body>
 </html>
